@@ -1,1 +1,17 @@
-[]
+[
+    {
+        "nome": "b",
+        "genero": "b",
+        "ano": "b"
+    },
+    {
+        "nome": "a",
+        "genero": "a",
+        "ano": "a"
+    },
+    {
+        "nome": "d",
+        "genero": "c",
+        "ano": "c"
+    }
+]

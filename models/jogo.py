@@ -1,3 +1,4 @@
+
 class Jogo:
     def __init__(self, nome, genero, ano):
         self.nome = nome
@@ -9,9 +10,22 @@ class Jogo:
 
     def para_dict(self):
         # TODO: completar
-        pass
+        return {
+            "nome": self.nome,
+            "genero": self.genero,
+            "ano": self.ano
+        }
 
     @staticmethod
     def de_dict(dados):
         # TODO: completar
-        pass
+        return Jogo(
+            dados["nome"],
+            dados["genero"],
+            dados["ano"]
+        )
+        
+
+    @staticmethod
+    def categoria_padrao():
+        return "Ação"
